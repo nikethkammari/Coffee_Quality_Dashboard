@@ -153,18 +153,6 @@ Coffee-Quality-Analysis-PowerBI/
 
 ---
 
-##  Skills Demonstrated
-
-- Data Analysis
-- Business Intelligence
-- Data Modeling
-- DAX
-- KPI Development
-- Data Visualization
-- Dashboard Development
-- Analytical Thinking
-- Business Reporting
-- Data Storytelling
 
 
 ##  Author
