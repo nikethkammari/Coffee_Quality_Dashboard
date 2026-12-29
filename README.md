@@ -112,10 +112,6 @@ Analyzes the following sensory attributes:
 
 ## 📸 Dashboard Screenshots
 
-### Quality Overview
-
-![Quality Overview](screenshots/quality-overview.png)
-
 
 
 
