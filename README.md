@@ -108,14 +108,7 @@ Analyzes the following sensory attributes:
 - Dashboard navigation buttons.
 - User-friendly analytical reporting.
 
----
 
-## 📸 Dashboard Screenshots
-
-
-
-
----
 
 ## 💡 Business Applications
 
