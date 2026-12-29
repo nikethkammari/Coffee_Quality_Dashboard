@@ -178,7 +178,7 @@ Coffee-Quality-Analysis-PowerBI/
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
 ### Niketh Kammari
 
@@ -196,6 +196,3 @@ If you find this project useful, consider giving this repository a star.
 
 ---
 
-<p align="center">
-  <b>Transforming Raw Data into Meaningful Business Insights</b>
-</p>
