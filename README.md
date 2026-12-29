@@ -153,7 +153,7 @@ Coffee-Quality-Analysis-PowerBI/
 
 ---
 
-## 🧠 Skills Demonstrated
+##  Skills Demonstrated
 
 - Data Analysis
 - Business Intelligence
@@ -166,17 +166,6 @@ Coffee-Quality-Analysis-PowerBI/
 - Business Reporting
 - Data Storytelling
 
----
-
-## 🔮 Future Enhancements
-
-- Predictive coffee quality analysis using Machine Learning.
-- Automated data refresh and integration.
-- Advanced geographical visualizations.
-- Supplier performance monitoring.
-- Automated quality assessment reports.
-
----
 
 ##  Author
 
