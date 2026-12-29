@@ -124,9 +124,6 @@ Analyzes the following sensory attributes:
 
 ![Sensory Analysis](screenshots/sensory-analysis.png)
 
-### Defects & Moisture
-
-![Defects and Moisture](screenshots/defects-moisture.png)
 
 ---
 
