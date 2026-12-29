@@ -116,9 +116,6 @@ Analyzes the following sensory attributes:
 
 ![Quality Overview](screenshots/quality-overview.png)
 
-### Origin & Processing
-
-![Origin and Processing](screenshots/origin-processing.png)
 
 
 
