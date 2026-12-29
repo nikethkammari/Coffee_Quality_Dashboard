@@ -120,9 +120,6 @@ Analyzes the following sensory attributes:
 
 ![Origin and Processing](screenshots/origin-processing.png)
 
-### Sensory Analysis
-
-![Sensory Analysis](screenshots/sensory-analysis.png)
 
 
 ---
