@@ -151,25 +151,17 @@ Coffee-Quality-Analysis-PowerBI/
 4. Navigate through the dashboard pages.
 5. Explore the data using interactive filters and visualizations.
 
----
+## 👩‍💻 Project Author
 
-
-
-##  Author
-
-### Niketh Kammari
+### Manasa Gangothri
 
 **B.Tech – Computer Science and Engineering | 2027**
 
-Software Development | Data Analytics | AI/ML Engineering | Full-Stack Development
+Software Development | Data Analytics | AI & ML | Full-Stack Development
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nikethkammari)
-
----
-
-## ⭐ Support
-
-If you find this project useful, consider giving this repository a star.
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Manasa-Gangothri)
 
 ---
+
+
 
