@@ -149,13 +149,13 @@ Coffee-Quality-Analysis-PowerBI/
 
 ## 👩‍💻 Project Author
 
-### Manasa Gangothri
+### Niketh Kammari
 
 **B.Tech – Computer Science and Engineering | 2027**
 
 Software Development | Data Analytics | AI & ML | Full-Stack Development
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Manasa-Gangothri)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nikethkammari)
 
 ---
 
