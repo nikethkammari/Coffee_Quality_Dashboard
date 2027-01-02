@@ -127,11 +127,7 @@ Analyzes the following sensory attributes:
 Coffee-Quality-Analysis-PowerBI/
 │
 ├── Coffee Quality Dashboard.pbix
-├── screenshots/
-│   ├── quality-overview.png
-│   ├── origin-processing.png
-│   ├── sensory-analysis.png
-│   └── defects-moisture.png
+├── Coffee_Quality_CQI_Complete_Documentation
 └── README.md
 ```
 
